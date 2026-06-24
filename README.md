@@ -6,6 +6,7 @@
 
 ## 📰 Citation
 
+```bibtex
 @article{antioff2026,
   title={Uncertainty-Aware Semantic Manifold Learning for Multimodal Offensive meme Detection},
   author={Yulin Lei, Jin Yang, Deming Mao},
@@ -13,3 +14,4 @@
   year={2026},
   note={Under review}
 }
+```
