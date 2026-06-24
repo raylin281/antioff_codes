@@ -7,7 +7,7 @@
 ## 📰 Citation
 
 @article{antioff2026,
-  title={ANTIOFF: Uncertainty-aware Multimodal Toxicity Detection via Soft Topology and Wasserstein Geometry},
+  title={Uncertainty-Aware Semantic Manifold Learning for Multimodal Offensive meme Detection},
   author={Yulin Lei, Jin Yang, Deming Mao},
   journal={IEEE Transactions on Multimedia},
   year={2026},
