@@ -1,6 +1,6 @@
 # Uncertainty-Aware Semantic Manifold Learning for Multimodal Offensive meme Detection
 
-> **📌 This repository contains the core algorithmic components​ of ANTIOFF, as described in our IEEE TMM submission.**
+> **📌 This repository contains the core algorithmic components​ of ANTIOFF for review, as described in our IEEE TMM submission.**
 
 ---
 
